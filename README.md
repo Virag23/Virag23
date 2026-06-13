@@ -25,3 +25,6 @@ LinkedIn: [linkedin.com/in/virag-nandgaonkar](https://www.linkedin.com/in/virag-
 
 ⚡ Portfolio:
 https://virag23.github.io/Virag-Portfolio/
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Virag23&show_icons=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Virag23&layout=compact)
